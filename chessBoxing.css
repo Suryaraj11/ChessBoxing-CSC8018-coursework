@@ -1,0 +1,488 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital@0;1&family=Kanit:wght@700&display=swap');
+
+body {
+  background-color: #bebebe;
+  display: flex;
+  margin: 0px;
+  justify-content: center;
+}
+
+#main-padding {
+  width: 750px;
+  width: 825px;
+  margin: 0 auto;
+}
+
+/* Black backgroung */
+header {
+  background: black;
+  position: relative;
+  width: 100%;
+  height: 234px;
+  overflow: hidden;
+}
+
+/* Background image container */
+#header-background {
+  position: absolute;
+  top: 0;
+  left: 51%;
+  transform: translateX(-50%);
+  width: 682px;
+  height: 239px;
+  background-image: url("https://github.com/cgshep/csc8018-coursework-resources/blob/master/assets/chessboxing_background.jpg?raw=true");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* Title */
+#chessboxing-text {
+  margin-left: 80px;
+  position: absolute;
+  top: 4px;
+  font-family: 'Kanit', sans-serif;
+  font-size: 72px;
+  color: white;
+  z-index: 2;
+}
+
+/* Links */
+.section-links {
+  position: absolute;
+  bottom: -25px;
+  right: 63px;
+  display: flex;
+  list-style: none;
+  font-family: 'Kanit', sans-serif;
+  font-weight: bold;
+  font-size: 18.5px;
+  justify-content: flex-end;
+  align-items: flex-end;
+  z-index: 2;
+}
+
+.section-links li {
+  padding: 16px;
+  padding-top: 11px;
+}
+
+.section-links li:hover {
+  background-color: #fff6;
+}
+
+.section-links a:hover {
+  color: yellow;
+}
+
+/* Link styles */
+.section-links li a {
+  text-decoration: none;
+  color: white;
+}
+
+/* positioning and fonts for main section */
+main {
+  background-color: white;
+  line-height: 23px;
+  padding-top: 25px;
+  padding-left: 80px;
+  padding-right: 72px;
+  font-family: 'Crimson Text', serif;
+  font-size: 18px;
+  top: 400px;
+}
+
+/* positioning and border for image and video */
+.images-border,
+.video-border {
+  float: right;
+  margin-left: 26px;
+  text-align: center;
+  border-radius: 18px;
+  border-style: solid;
+  padding: 18px;
+  width: min-content;
+  border-color: #cccccc;
+  border-width: 3px;
+}
+
+.video-border {
+  margin-left: 22px;
+}
+
+/* remove figure tags extra margin */
+.images-border figure{
+      margin: 0px;
+    line-height: 24px;
+    width: 380px;
+}
+
+.video-border figure {
+margin: 0px;
+    line-height: 24px;
+}
+
+/* Italics handling */
+.italics-caption {
+  padding-top: 10px;
+  font-size: 17.5px;
+  font-family: 'Crimson Text', sans-serif;
+  font-style: italic;
+  text-align: center;
+}
+
+/* size properties for image and video */
+#ring-image-padding {
+  width: 375px;
+  height: 240px;
+}
+
+#iframe-width {
+  width: 370px;
+  height: 200px;
+}
+
+/* grouping table and map */
+#table-width {
+  margin: 0px;
+  padding-top: 5px;
+  padding-left: 17px;
+  padding-bottom: 15px;
+  text-align: center;
+  border-radius: 14px;
+  border-style: solid;
+  border-color: #cccccc;
+  border-width: 2px;
+}
+
+/* positioning map */
+#table-content {
+  font-size: 16px;
+  margin-top: 20px;
+  display: flex;
+  text-align: left;
+  line-height: 31px;
+}
+
+tr:hover{
+  background-color: rgb(250, 250, 150);
+}
+
+/* positioning and border properties for table */
+table,
+th,
+td {
+  padding-right: 11.5px;
+  padding-left: 6px;
+  border-top: 2px solid #cccccc;
+  border-bottom: 2px solid #cccccc;
+  border-collapse: collapse;
+}
+
+/* border properties for table*/
+td {
+  border-top: 1.3px solid #cccccc;
+  border-bottom: 1.3px solid #cccccc;
+}
+
+/* text properties for table content */
+th {
+  font-size: 16px;
+  text-align: center;
+}
+
+/* positioning image */
+#table-content img {
+  margin-top: 60px;
+  height: 100%;
+  width: 340px;
+}
+
+.chess-coin::before {
+  font-size: 70px;
+  margin: 0 3.5px;
+}
+
+/* white queen chess coin */
+#history::before {
+  content: "\2655";
+}
+
+/* black king chess coin */
+#rules::before {
+  content: "\265A";
+}
+
+/* white rook chess coin */
+#training::before {
+  content: "\2656";
+}
+
+/* black bishop chess coin */
+#man-versus-machine::before {
+  content: "\265D";
+}
+
+#history,
+#rules,
+#training,
+#man-versus-machine {
+  font-family: 'Kanit', sans-serif;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+/* properties for lists */
+.bulletin-properties {
+  padding: 0px;
+  margin-left: 40px;
+  line-height: 27px;
+}
+
+/* properties for final quote */
+#final-quote {
+  padding-bottom: 56px;
+  line-height: normal;
+  font-size: 15px;
+  font-family: none;
+  font-style: italic;
+  margin-left: 64px;
+  margin-right: 42px;
+  margin-bottom: 0px;
+}
+
+/* footer background and text positioning */
+footer {
+  font-size: 17px;
+  display: flex;
+  background: black;
+  color: #e9e7e7cc;
+  height: 100px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+footer p a {
+  text-decoration-thickness: from-font;
+  color: #e9e7e7cc;
+}
+
+/* adjusting ring image to be placed in centre while pixel is less than 685 */
+@media (max-width: 685px) {
+
+  #intro-text,
+  #history-block {
+    justify-items: center;
+  }
+
+  .images-border,
+  .video-border {
+    float: none;
+  }
+
+}
+
+/* adjusting values for phone compatibility for width less than 600 pixels */
+@media (max-width: 600px) {
+
+  body {
+    background-color: #ffffff;
+    display: flex;
+    margin: 0px;
+  }
+
+  #main-padding {
+    width: inherit;
+  }
+
+  header {
+    width: inherit;
+    position: revert;
+    height: auto;
+  }
+
+  #header-background {
+    transform: none;
+    position: revert;
+    padding-top: 9.3vw;
+    color: white;
+    background: no-repeat;
+    background-image: url("https://github.com/cgshep/csc8018-coursework-resources/blob/master/assets/chessboxing_background.jpg?raw=true");
+    background-size: contain;
+    height: 45vw;
+    width: auto;
+  }
+
+  #chessboxing-text {
+    margin: 0px;
+    top: 1vw;
+    font-size: 10.5vw;
+    font-family: 'Kanit', sans-serif;
+    padding-top: 9.5vw;
+    padding-left: 1.5vw;
+  }
+
+  .section-links {
+    bottom: auto;
+    top: 25vw;
+    right: 0px;
+    position: absolute;
+    display: flex;
+    list-style-type: none;
+    font-family: 'Kanit', sans-serif;
+    text-align: right;
+    font-size: 3vw;
+    flex-direction: column;
+  }
+
+  .section-links li {
+    padding-bottom: 1vw;
+    padding-top: 1vw;
+    padding-right: 2vw;
+    width: 96vw;
+    height: 4.6vw;
+  }
+
+  .section-links li:hover a {
+    color: yellow;
+  }
+
+  .section-links li:hover {
+    background-color: #fff6;
+  }
+
+  main {
+    line-height: 5vw;
+    padding: 3vw;
+    padding-top: 7vw;
+    font-size: 3.7vw;
+  }
+
+  #table-content {
+    align-items: center;
+    font-size: 3.1vw;
+    margin-top: 5vw;
+    display: flex;
+    text-align: left;
+    line-height: 7vw;
+    flex-wrap: wrap;
+    flex-direction: column;
+  }
+
+  #intro-text,
+  #history-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .images-border {
+    padding: 4vw;
+    float: none;
+    margin-left: 0px;
+    width: min-content;
+    height: auto;
+    border-width: 0.5vw;
+    border-radius: 4vw;
+  }
+
+  .video-border {
+    padding: 4vw;
+    float: none;
+    margin-left: 0px;
+    width: min-content;
+    height: auto;
+    border-width: 0.5vw;
+    border-radius: 4vw;
+  }
+
+  .images-border figure{
+    width: auto;
+}
+
+  #ring-image-padding {
+    width: 79vw;
+    height: 53vw;
+  }
+
+  #iframe-width {
+    width: 79vw;
+    height: 46vw;
+  }
+
+  #table-width {
+    width: 87vw;
+    border-width: 0.5vw;
+    border-radius: 4vw;
+  }
+
+  table,
+  th,
+  td {
+    padding-right: 2vw;
+    padding-left: 1.5vw;
+    border-top: 0.4vw solid #cccccc;
+    border-bottom: 0.4vw solid #cccccc;
+  }
+
+  th {
+    font-size: 3.3vw;
+  }
+
+  td {
+    border-top: 0.2vw solid #cccccc;
+    border-bottom: 0.2vw solid #cccccc;
+  }
+
+  #table-content img {
+    margin-top: 3vw;
+    height: auto;
+    width: 85vw;
+  }
+
+
+
+  .italics-caption {
+    padding-top: 3vw;
+    line-height: 5vw;
+    font-size: 3.77vw;
+  }
+
+  #history,
+  #rules,
+  #training,
+  #man-versus-machine {
+    line-height: 9vw;
+    font-size: 5.4vw;
+    margin-top: 4vw;
+    margin-bottom: 4vw;
+  }
+
+  #history::before,
+  #rules::before,
+  #training::before,
+  #man-versus-machine::before {
+    font-size: 13vw;
+  }
+
+  .bulletin-properties {
+    margin-left: 7vw;
+    line-height: 6vw;
+  }
+
+  #final-quote {
+    font-size: 3.1vw;
+    font-family: none;
+    font-style: italic;
+    margin-left: 8vw;
+    margin-right: 10vw;
+  }
+
+  footer {
+    height: 20vw;
+    font-size: 2.8vw;
+    margin-top: 5vw;
+  }
+
+}
